@@ -1,146 +1,53 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velocity Cycles | Ride Beyond Limits</title>
+<title>VELOCITY CYCLES | Ride Beyond Limits</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background: #080d18;
-  color: white;
-}
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 8%;
-  background: #101827;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #38bdf8;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-}
-
-.hero {
-  min-height: 480px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 50px 20px;
-  background: linear-gradient(#0009,#000b),
-  url("https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1600")
-  center/cover;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 7vw, 70px);
-  margin-bottom: 15px;
-}
-
-.hero p {
-  font-size: 18px;
-  margin-bottom: 25px;
-}
-
-.btn {
-  background: #38bdf8;
-  color: #08111f;
-  padding: 14px 25px;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
-  text-decoration: none;
-}
-
-section {
-  padding: 65px 8%;
-  text-align: center;
-}
-
-section h2 {
-  font-size: 32px;
-  margin-bottom: 30px;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 25px;
-}
-
-.card {
-  background: #172235;
-  border-radius: 12px;
-  overflow: hidden;
-  padding-bottom: 22px;
-}
-
-.card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-}
-
-.card h3 {
-  margin: 18px 0 8px;
-}
-
-.card p {
-  color: #38bdf8;
-  margin-bottom: 15px;
-}
-
-.about {
-  background: #101827;
-  line-height: 1.8;
-}
-
-.contact input,
-.contact textarea {
-  width: 100%;
-  max-width: 500px;
-  padding: 14px;
-  margin: 8px;
-  border: 0;
-  border-radius: 6px;
-}
-
-footer {
-  background: #101827;
-  padding: 25px;
-  text-align: center;
-  color: #aaa;
-}
-
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-  nav a {
-    margin: 0 7px;
-    font-size: 13px;
-  }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d0b;color:white}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#101713;position:sticky;top:0;z-index:10}
+.logo{font-size:24px;font-weight:bold;color:#a5ff38}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#a5ff38}
+.hero{padding:100px 8%;min-height:470px;display:flex;align-items:center;background:linear-gradient(90deg,#080d0b 10%,#080d0b99 65%,transparent),url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero-content{max-width:600px}
+.hero h1{font-size:58px;line-height:1.1}
+.hero h1 span,.heading span{color:#a5ff38}
+.hero p{color:#ddd;font-size:18px;margin:20px 0 28px;line-height:1.6}
+.btn{display:inline-block;background:#a5ff38;color:#101713;padding:14px 26px;border-radius:7px;text-decoration:none;font-weight:bold}
+section{padding:70px 8%}
+.heading{text-align:center;font-size:35px;margin-bottom:38px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#141d17;border:1px solid #29382c;border-radius:15px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#a5ff38}
+.card img{width:100%;height:230px;object-fit:cover;display:block}
+.info{padding:22px}
+.tag{display:inline-block;background:#263a25;color:#a5ff38;padding:6px 11px;border-radius:20px;font-size:12px;margin-bottom:12px}
+.info h3{font-size:22px;margin-bottom:8px}
+.info p{color:#bbb;margin:9px 0;line-height:1.5}
+.price{color:#a5ff38;font-size:25px;font-weight:bold;margin:17px 0}
+.spec{font-size:14px;color:#ccc;line-height:1.9}
+.details{margin-top:18px;background:#a5ff38;color:#101713;padding:11px 17px;border:0;border-radius:6px;font-weight:bold}
+.about{background:#111a14;text-align:center}
+.about p{max-width:750px;margin:auto;color:#ccc;line-height:1.8;font-size:17px}
+.stats{display:flex;justify-content:center;gap:65px;margin-top:35px;flex-wrap:wrap}
+.stats strong{display:block;color:#a5ff38;font-size:30px;margin-bottom:8px}
+.contact{text-align:center}
+.contact p{color:#bbb;margin:12px}
+footer{background:#101713;text-align:center;padding:25px;color:#aaa;font-size:14px}
+@media(max-width:600px){
+header{padding:17px 5%;flex-wrap:wrap;gap:15px}
+.logo{font-size:20px}
+nav a{margin-left:10px;font-size:12px}
+.hero{padding:75px 7%;min-height:400px}
+.hero h1{font-size:42px}
+section{padding:55px 6%}
+.heading{font-size:29px}
 }
 </style>
 </head>
@@ -148,86 +55,111 @@ footer {
 <body>
 
 <header>
-  <div class="logo">VELOCITY CYCLES</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#bikes">Bikes</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">VELOCITY CYCLES</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#bikes">Bikes</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <div class="hero" id="home">
-  <h1>RIDE BEYOND LIMITS</h1>
-  <p>Discover your next adventure with Velocity Cycles.</p>
-  <a href="#bikes" class="btn">EXPLORE BIKES</a>
+<div class="hero-content">
+<h1>RIDE BEYOND <span>LIMITS.</span></h1>
+<p>Discover your next adventure. Explore our collection of mountain bikes, racing bikes and everyday road bicycles.</p>
+<a href="#bikes" class="btn">EXPLORE COLLECTION</a>
+</div>
 </div>
 
 <section id="bikes">
-  <h2>OUR BIKES</h2>
-  <div class="products">
+<h2 class="heading">OUR <span>BICYCLE COLLECTION</span></h2>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=600">
-      <h3>Mountain Pro</h3>
-      <p>₹18,999</p>
-      <button class="btn" onclick="orderBike('Mountain Pro')">Enquire Now</button>
-    </div>
+<div class="products">
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600">
-      <h3>Road Racer</h3>
-      <p>₹24,999</p>
-      <button class="btn" onclick="orderBike('Road Racer')">Enquire Now</button>
-    </div>
+<!-- MOUNTAIN BIKE -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544191696-15693072a7c7?auto=format&fit=crop&w=900&q=85" alt="Mountain bike">
+<div class="info">
+<span class="tag">MOUNTAIN BIKE</span>
+<h3>Trail Blazer X1</h3>
+<p>Built for adventure and off-road trails.</p>
+<div class="price">₹18,999</div>
+<div class="spec">
+Aluminium alloy frame<br>
+21-speed gears<br>
+Front suspension<br>
+Mechanical disc brakes<br>
+29-inch wheels
+</div>
+<button class="details" onclick="alert('Trail Blazer X1 - Sample MTB bicycle. All specifications and price are fictional.')">VIEW DETAILS</button>
+</div>
+</div>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?w=600">
-      <h3>City Explorer</h3>
-      <p>₹12,999</p>
-      <button class="btn" onclick="orderBike('City Explorer')">Enquire Now</button>
-    </div>
+<!-- RACING BIKE -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=900&q=85" alt="Racing road bicycle">
+<div class="info">
+<span class="tag">RACING BIKE</span>
+<h3>Speed Pro R2</h3>
+<p>Designed for speed and long-distance rides.</p>
+<div class="price">₹24,999</div>
+<div class="spec">
+Lightweight alloy frame<br>
+14-speed gears<br>
+Drop handlebars<br>
+Caliper brakes<br>
+700C thin tyres
+</div>
+<button class="details" onclick="alert('Speed Pro R2 - Sample racing bicycle. All specifications and price are fictional.')">VIEW DETAILS</button>
+</div>
+</div>
 
-  </div>
+<!-- NORMAL ROAD BIKE -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=85" alt="Everyday road bicycle">
+<div class="info">
+<span class="tag">CITY / ROAD BIKE</span>
+<h3>City Runner C3</h3>
+<p>Comfortable bicycle for everyday city rides.</p>
+<div class="price">₹14,999</div>
+<div class="spec">
+Comfortable alloy frame<br>
+7-speed gears<br>
+Flat handlebars<br>
+Everyday road tyres<br>
+Comfortable riding position
+</div>
+<button class="details" onclick="alert('City Runner C3 - Sample everyday bicycle. All specifications and price are fictional.')">VIEW DETAILS</button>
+</div>
+</div>
+
+</div>
 </section>
 
 <section class="about" id="about">
-  <h2>ABOUT US</h2>
-  <p>
-    At Velocity Cycles, we believe every ride is an adventure.
-    Our mission is to bring quality, performance and excitement
-    to every cyclist.
-  </p>
+<h2 class="heading">WHY <span>VELOCITY?</span></h2>
+<p>Every journey begins with a ride. VELOCITY CYCLES is a sample bicycle brand concept created for bicycle enthusiasts. Explore different bicycle styles and imagine your next adventure.</p>
+<div class="stats">
+<div><strong>03</strong>Sample Models</div>
+<div><strong>100%</strong>Adventure</div>
+<div><strong>∞</strong>Possibilities</div>
+</div>
 </section>
 
 <section class="contact" id="contact">
-  <h2>CONTACT US</h2>
-  <form id="contactForm">
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <textarea placeholder="Your Message" rows="5" required></textarea>
-    <br>
-    <button class="btn" type="submit">SEND MESSAGE</button>
-  </form>
+<h2 class="heading">LET'S <span>CONNECT</span></h2>
+<p>Interested in our sample bicycle collection?</p>
+<p>Phone: +91 00000 00000</p>
+<p>Email: hello@velocitycycles.example</p>
+<p style="font-size:12px;margin-top:20px">These are fictional demo contact details.</p>
 </section>
 
 <footer>
-  © 2026 VELOCITY CYCLES | Demo Website
+© 2026 VELOCITY CYCLES | Sample Demo Website
+<br><br>
+Ride Beyond Limits.
 </footer>
-
-<script>
-function orderBike(name) {
-  alert("Thank you for your interest in " + name +
-  "! Please contact our team.");
-}
-
-document.getElementById("contactForm")
-.addEventListener("submit", function(event) {
-  event.preventDefault();
-  alert("Thank you! This is a demo form.");
-  this.reset();
-});
-</script>
 
 </body>
 </html>
